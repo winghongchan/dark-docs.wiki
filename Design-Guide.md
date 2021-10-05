@@ -8,7 +8,7 @@
 - `--ripple` is used around things are in `--paleblue`. 
 
 # Plans
-These plans are in approximately the order that I want to work on them.
+These plans are in approximately the order that I want to work on them. They will be moved to the Issues tab eventually, because they don’t really belong here do they?
 - **Scrollbars.** In Firefox, the Table of Contents scrollbar is white and I do need to change that (thankfully it auto-hides). In Chromium browsers, the scrollbar thumbs stand out too much on a dark background. 
 - **Formatting.** The code is not very well laid out, and I want to improve this as the stylesheet expands.
 - **Sheets and Slides.** I want to support them eventually, using their respective accent colors. 
