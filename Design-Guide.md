@@ -1,5 +1,5 @@
 # Color usage
-- `--darkgray` is used for backgrounds - all backgrounds. (The use of the lighter shade in the expanded side panel items is being decided)
+- `--darkgray` is used for most backgrounds. 
 - `--gray` is used for hovered items placed on `--darkgray`, to provide feedback that indicates that the page is responsive.
 - `--lightgray` is used for hovered items placed on `--gray`, also to provide feedback. 
 - `--lightergray` is used for some text, mostly disabled menu items. (This color has not been implemented yet. Its HEX value is `#9aa0a6`.)
