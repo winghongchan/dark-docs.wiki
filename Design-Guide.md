@@ -3,7 +3,8 @@
 - `--gray` is used for hovered items placed on `--darkgray`, to provide feedback that indicates that the page is responsive.
 - `--lightgray` is used for hovered items placed on `--gray`, also to provide feedback. 
 - `--lightergray` is used for some text, mostly disabled menu items.
-- `--paleblue` is used for activated text and icons, like enabled options or focused input fields. (The use of "blue" in the name may change in the future, as the other Workspace products do not use blue.)
+- `--paleblue` is used for activated text and icons, like enabled options or focused input fields, and for blue buttons. (The use of "blue" in the name may change in the future, as the other Workspace products do not use blue.)
+- `--palerblue` replaces --paleblue when a button is clicked on.
     - `--pale-icons` is the filter for picture or SVG icons to achieve something close to `--paleblue`.
 - `--ripple` is used around things are in `--paleblue`. 
 
