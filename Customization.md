@@ -17,4 +17,4 @@ with:
   background-size: cover;
 }
 ```
-and substitute image URL with anything you want.
+and substitute image URL with anything you want. Do this in a separate style so it won't be overwritten when Dark Docs is updated.
